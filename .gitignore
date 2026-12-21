@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/studypilot/
+!/studypilot/SKILL.md
+!/studypilot.zip
+!/server.py
+!/test.py
+!/example.json
+!/template.json

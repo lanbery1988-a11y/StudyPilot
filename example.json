@@ -1,0 +1,18 @@
+[
+  {
+    "id": "demo1",
+    "subject": "虚构星历",
+    "topic": "星周换算",
+    "kind": "demo",
+    "source": "虚构规则第1条，每星周有4天",
+    "verified": true,
+    "question": "每星周有4天，3星周共有几天？",
+    "options": {
+      "A": "7天",
+      "B": "12天"
+    },
+    "answer": [
+      "B"
+    ]
+  }
+]
